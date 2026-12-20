@@ -1,0 +1,10 @@
+ultralytics==8.4.239
+opencv-python==5.1.0.95
+pymavlink==2.4.50
+geopy==2.5.0
+folium==1.0.0
+requests==2.34.2
+scipy==1.18.1
+lap==0.5.14
+projectairsim==1.1.0
+# YOLO on the GPU (NVIDIA): install PyTorch with CUDA separately, see README
